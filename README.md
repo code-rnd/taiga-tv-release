@@ -6,11 +6,11 @@
 
 [Последняя стабильная версия](https://github.com/code-rnd/taiga-tv-release/releases/latest)
 
-На странице выпуска выберите **TaigaTV.apk** в разделе Assets.
+**[Скачать TaigaTV.apk](https://github.com/code-rnd/taiga-tv-release/releases/latest/download/TaigaTV.apk)**
 
 ## Установка на телевизоре
 
-1. Если на ТВ есть браузер с загрузкой файлов, откройте ссылку выше и скачайте **TaigaTV.apk**.
+1. Если на ТВ есть браузер с загрузкой файлов, нажмите **[Скачать TaigaTV.apk](https://github.com/code-rnd/taiga-tv-release/releases/latest/download/TaigaTV.apk)**.
 2. Откройте скачанный файл в браузере или файловом менеджере и подтвердите установку в окне Android.
 3. Откройте TaigaTV из списка приложений.
 
